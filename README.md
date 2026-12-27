@@ -1,4 +1,4 @@
-# portfolio-teja 🎀
+# PORTFOLIO-Teja 🎀
 
 🔗 **Live site:** https://your-ttejashri.github.io/portfolio-teja/
 
