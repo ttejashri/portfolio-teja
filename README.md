@@ -1,6 +1,7 @@
 # PORTFOLIO-Teja 🎀
 
-🔗 **Live site:** https://ttejashri.github.io/portfolio-teja/
+🔗 **Live site:** https://github.com/ttejashri/portfolio-teja'
+  
 
 # FEATURES
 - Floating cartton avatar
