@@ -1,6 +1,6 @@
 # PORTFOLIO-Teja 🎀
 
-🔗 **Live site:** https://github.com/ttejashri/portfolio-teja'
+🔗 **Live site:** https://ttejashri.github.io/portfolio-teja/'
   
 
 # FEATURES
