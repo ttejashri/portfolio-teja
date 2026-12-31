@@ -4,9 +4,10 @@ const links = { LinkedIn: 'https://www.linkedin.com/in/tejashri-t/',
                 Email: 'ttejashri246@gmail.com' };
 const resume = 'Resume.pdf'; // e.g. 'resume.pdf'
 const projects = [
-  { name: 'PORTFOLIO', status: 'Active', desc: 'A personal portfolio website with a pastel pixel theme. It showcases my projects, tech stack, certifications and resume, with smooth section navigation and a cartoon avatar.', langs: 'HTML , CSS , JAVASCRIPT', repo: '' },
+  { name: 'PORTFOLIO', status: 'Active', desc: 'A personal portfolio website with a pastel pixel theme. It showcases my projects, tech stack, certifications and resume, with smooth section navigation and a cartoon avatar.', langs: 'HTML , CSS , JAVASCRIPT', repo: 'https://github.com/ttejashri/portfolio-teja' },
   { name: 'FULL STACK PROJECT', status: 'Not Started', desc: '', langs: '', repo: '' },
-  { name: 'CYBERCRIME PORTAL', status: 'Not Started', desc: '', langs: '', repo: '' }
+  { name: 'CYBERCRIME PORTAL', status: 'In Progress', desc: '', langs: 'HTML , CSS', repo: 'https://github.com/ttejashri/cybercrime-portal-teja' },
+  { name: 'PERSONAL EXPENSE TRACKER', status: 'Completed', desc:'Full stack web app built with HTML, CSS, JAVASCRIPT, JAVA(SpringBoot) and MYSQL, with Chart.js graphs of spending by category.', langs: 'HTML , CSS , JAVASCRIPT , JAVA , SQL , FRAMEWORK , LIBRARY , DATABASE , SOFTWARE', repo:''}
 ];
 const skills = ['HTML','CSS','JAVASCRIPT','PYTHON','JAVA'];
 const certs = [
